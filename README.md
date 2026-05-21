@@ -5,6 +5,8 @@
 
 Award and vest team bonuses on Stellar. No spreadsheets, no doubts about what was promised.
 
+Last updated: 2026-05-21
+
 
 ## At a glance
 
